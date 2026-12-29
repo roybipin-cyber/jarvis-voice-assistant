@@ -1,0 +1,8 @@
+SpeechRecognition>=3.10.0
+pyttsx3>=2.90
+wikipedia>=1.4.0
+psutil>=5.9.0
+python-dotenv>=1.0.0
+# Optional microphone backend (Windows/Linux/macOS):
+# Install manually if needed: pip install PyAudio
+PyAudio>=0.2.14; platform_system != "Linux"
